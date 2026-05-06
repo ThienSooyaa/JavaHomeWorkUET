@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/Bài1/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài2/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài3/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài4/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài5/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài6/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài7/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài8/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài9/pom.xml" />
+        <option value="$PROJECT_DIR$/Bài10/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="ms-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>
